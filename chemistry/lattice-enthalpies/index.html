@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en-GB" data-subject="chem">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1E5F86">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<link rel="icon" href="../../assets/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Study">
+<title>Comparing Lattice Enthalpies · Chemistry</title>
+<link rel="stylesheet" href="../../assets/lesson.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700&family=Literata:opsz,wght@7..72,500;7..72,700&display=swap">
+</head>
+<body data-lesson="lattice-enthalpies-v1">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="var(--muted)"/></marker></defs></svg>
+<header class="bar">
+  <div class="bar-in">
+    <div class="bar-top">
+      <div class="brandwrap"><a class="back" href="../">← Chemistry</a><span class="brand">Lattice enthalpies</span></div>
+      <div class="prog" role="progressbar" aria-label="Lesson progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="progfill"></i></div>
+      <span class="progtxt" id="progtxt">0 of 8 sections</span>
+      <button class="btn quiet" id="openSettings" aria-haspopup="dialog">Settings</button>
+    </div>
+    <nav class="tabs" aria-label="Lesson sections" id="tabs"></nav>
+  </div>
+</header>
+<main class="wrap" id="main">
+<!-- ============ START ============ -->
+<section class="screen stack" data-sec="start" data-name="Start">
+  <p class="eyebrow">AQA A-level Chemistry · 3.1.8.1 Born–Haber cycles · comparing lattice enthalpies</p>
+  <h1>Comparing lattice enthalpies</h1>
+  <p>This topic boils down to <b>two questions</b> and <b>two tools</b>. Learn which tool fits which question and most of the marks follow.</p>
+  <div class="map" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+    <div class="def"><dt>Two <u>different</u> compounds?</dt><dd>“Why is NaCl’s lattice enthalpy bigger than NaI’s?” → use <b>CRAM</b>: <b>C</b>harge, <b>R</b>adius, <b>A</b>ttraction, <b>M</b>ore.</dd></div>
+    <div class="def"><dt>The <u>same</u> compound, two methods?</dt><dd>“Why does the Born–Haber value for AgCl differ from the perfect ionic model?” → use <b>covalent character</b>.</dd></div>
+  </div>
+  <div id="resumeBox" hidden class="tip"><b>Welcome back</b><span id="resumeTxt"></span> <button class="btn solid" id="resumeBtn" style="margin-top:.5rem">Carry on where I stopped</button></div>
+  <div class="map" id="map"></div>
+  <div class="warn"><b>Spotted in the notes</b>
+    <span>1. <b>p39</b> says covalent character makes ionic bonds stronger “as covalent bonds are the strongest type of chemical bond”. That reason isn’t right: covalent bonds are not always stronger than ionic ones. The conclusion is fine. Section D gives the reason to write instead.</span><br>
+    <span>2. <b>p36 diagram</b>: only one ion has a charge drawn on it. The question asks you to <b>show the charges</b>, so label <b>every</b> ion (Ag⁺ and F⁻) and make them alternate. Section A shows it in 3D.</span><br>
+    <span>3. <b>p40 Q1</b>: the notes answer “more exothermic”, which is right for lattice enthalpy of <b>formation</b>. The table on that page is <b>dissociation</b>, where the Born–Haber value is <b>more endothermic</b>. Section E has a phrase that works for both.</span></div>
+  <div class="card">
+    <h3>How the labels work</h3>
+    <div class="row"><span class="tag notes">Class notes</span><span class="small">From the notes booklet.</span></div>
+    <div class="row"><span class="tag orig">Original question</span><span class="small">A question from the notes, with its mark scheme.</span></div>
+    <div class="row"><span class="tag new">New question</span><span class="small">AQA-style practice written for this lesson.</span></div>
+    <div class="row"><span class="tag extra">Extra help</span><span class="small">Tricks and explanations to make it stick.</span></div>
+  </div>
+  <div class="card"><h3>Flashcards and slides</h3><p class="small">Smart flashcards at three difficulty levels, with printable cards and an Anki file, and the lesson as a PowerPoint.</p><div class="row"><a class="btn solid" href="flashcards.html" style="text-decoration:none">Open flashcards</a><a class="btn" href="Lattice-enthalpies-lesson.pptx" download style="text-decoration:none">Download the PowerPoint</a></div></div>
+  <div class="pager"><a class="btn quiet" href="../" style="text-decoration:none">← Chemistry</a><button class="btn solid" data-go="A">Start section A →</button></div>
+</section>
+
+<!-- ============ A ============ -->
+<section class="screen stack" data-sec="A" data-name="A · Ionic lattices" data-blurb="Recap: ionic bonding, the lattice in 3D, and why melting points are high." hidden>
+  <p class="eyebrow">Section A · about 5 minutes · recap of 3.1.3 Bonding</p>
+  <h2>Recap: the ionic lattice</h2>
+
+  <div class="card" data-read>
+    <div class="card-h"><h3>What holds an ionic compound together</h3><span class="tag notes">Class notes · p36</span></div>
+    <p><b>Ionic bonding</b> is the <b>strong electrostatic attraction between oppositely charged ions</b>. In a solid, the ions are packed into a <b>giant ionic lattice</b>: each positive ion is surrounded by negative ions and each negative ion by positive ions, so the attraction acts <b>in all directions</b>.</p>
+    <p>Breaking the lattice means overcoming <b>lots of strong attractions</b>, which needs <b>a lot of energy</b>. That is why ionic compounds have <b>high melting points</b>.</p>
+    <button class="listen" type="button">Read aloud</button>
+  </div>
+
+  <div class="card">
+    <div class="card-h"><h3>Turn the lattice in 3D</h3><span class="tag extra">Extra help · model</span></div>
+    <p class="small">Drag to turn it. Tap an ion to see its neighbours. Press <b>Show charges</b> to see how they alternate. Try <b>AgF</b>, the compound from the notes question below.</p>
+    <div class="lat3d" data-cmp="AgF"></div>
+  </div>
+
+  <h3 style="margin-top:.5rem">Check A</h3>
+  <div class="card" data-q="A1" data-label="A · Silver fluoride (5 marks)">
+    <div class="card-h"><span class="tag orig">Original question · p36</span><span class="marks">[5 marks]</span></div>
+    <p class="qtext">State the type of bonding involved in silver fluoride. Draw a diagram to show how the particles are arranged in a silver fluoride lattice and show the charges on the particles. Explain why the melting point of silver fluoride is high.</p>
+    <textarea aria-label="Your answer"></textarea>
+    <div class="hintbox" data-hints='["One word for the bonding type.","Diagram: a grid where Ag⁺ and F⁻ alternate. Every ion needs its charge.","Explain: what attracts what, and how much energy is needed?"]'><button class="btn quiet" data-hint>Show a hint</button></div>
+    <button class="btn" data-model>Compare with model answer</button>
+    <div class="reveal-body" hidden>
+      <ol class="clean"><li><b>Ionic</b> bonding. ✔</li>
+        <li>Diagram: a lattice of <b>alternating</b> ions ✔ with <b>every</b> ion labelled <b>Ag⁺</b> or <b>F⁻</b> ✔</li>
+        <li><b>Strong electrostatic attraction</b> between <b>oppositely charged ions</b> ✔</li>
+        <li>A <b>large amount of energy</b> is needed to <b>overcome</b> these attractions ✔</li></ol>
+      <div class="fig narrow"><svg viewBox="0 0 220 150" role="img" aria-label="A 4 by 3 grid of alternating Ag plus and F minus ions"><g font-size="12" font-weight="700" text-anchor="middle">
+        <g style="fill:var(--ink)"><line x1="35" x2="185" y1="30" y2="30" stroke="var(--line)"/><line x1="35" x2="185" y1="75" y2="75" stroke="var(--line)"/><line x1="35" x2="185" y1="120" y2="120" stroke="var(--line)"/><line x1="35" x2="35" y1="30" y2="120" stroke="var(--line)"/><line x1="85" x2="85" y1="30" y2="120" stroke="var(--line)"/><line x1="135" x2="135" y1="30" y2="120" stroke="var(--line)"/><line x1="185" x2="185" y1="30" y2="120" stroke="var(--line)"/></g>
+        <g><circle cx="35" cy="30" r="15" fill="#b9c2cb"/><text x="35" y="34">Ag⁺</text><circle cx="85" cy="30" r="17" fill="#9ad85a"/><text x="85" y="34">F⁻</text><circle cx="135" cy="30" r="15" fill="#b9c2cb"/><text x="135" y="34">Ag⁺</text><circle cx="185" cy="30" r="17" fill="#9ad85a"/><text x="185" y="34">F⁻</text>
+        <circle cx="35" cy="75" r="17" fill="#9ad85a"/><text x="35" y="79">F⁻</text><circle cx="85" cy="75" r="15" fill="#b9c2cb"/><text x="85" y="79">Ag⁺</text><circle cx="135" cy="75" r="17" fill="#9ad85a"/><text x="135" y="79">F⁻</text><circle cx="185" cy="75" r="15" fill="#b9c2cb"/><text x="185" y="79">Ag⁺</text>
+        <circle cx="35" cy="120" r="15" fill="#b9c2cb"/><text x="35" y="124">Ag⁺</text><circle cx="85" cy="120" r="17" fill="#9ad85a"/><text x="85" y="124">F⁻</text><circle cx="135" cy="120" r="15" fill="#b9c2cb"/><text x="135" y="124">Ag⁺</text><circle cx="185" cy="120" r="17" fill="#9ad85a"/><text x="185" y="124">F⁻</text></g></g></svg></div>
+      <p class="small muted">Her written explanation in the notes gets both explanation marks. The diagram needs a charge on every ion.</p></div></div>
+  <div class="card mcq" data-q="A2" data-label="A · What is broken on melting" data-answer="c">
+    <div class="card-h"><span class="tag new">New question</span></div>
+    <p class="qtext">When sodium chloride melts, what is overcome?</p>
+    <div class="opts">
+      <button data-o="a" data-fb="NaCl has no molecules, so there are no intermolecular forces to talk about. Never say “molecules” for an ionic compound.">Intermolecular forces between NaCl molecules</button>
+      <button data-o="b" data-fb="There are no covalent bonds to break in an ionic lattice.">Covalent bonds between Na and Cl atoms</button>
+      <button data-o="c" data-fb="Correct. Ions, oppositely charged, electrostatic attraction: the three key phrases.">Electrostatic attraction between oppositely charged ions</button>
+    </div><div class="fb" hidden aria-live="polite"></div></div>
+
+  <div class="done-row"><button class="btn solid" data-complete="A">Mark section A done</button><span class="small muted">You can take a break here.</span></div>
+  <div class="pager"><button class="btn quiet" data-go="start">← Start</button><button class="btn" data-go="B">Section B →</button></div>
+</section>
+
+<!-- ============ B ============ -->
+<section class="screen stack" data-sec="B" data-name="B · Formation vs dissociation" data-blurb="Pull a lattice apart and build it back: why one is + and the other −." hidden>
+  <p class="eyebrow">Section B · about 5 minutes</p>
+  <h2>Lattice enthalpy: two directions, two signs</h2>
+
+  <div class="card" data-read>
+    <div class="card-h"><h3>One lattice, two arrows</h3><span class="tag notes">Class notes · p36</span></div>
+    <div class="map" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+      <div class="def"><dt>Lattice enthalpy of <u>dissociation</u></dt><dd>Lattice → gaseous ions. You <b>break</b> the attractions, so energy goes <b>in</b>: <b>endothermic, +ΔH</b>.</dd><dd>NaCl(s) → Na⁺(g) + Cl⁻(g) &nbsp; ΔH = <b>+787</b> kJ mol⁻¹</dd></div>
+      <div class="def"><dt>Lattice enthalpy of <u>formation</u></dt><dd>Gaseous ions → lattice. Attractions <b>form</b>, so energy comes <b>out</b>: <b>exothermic, −ΔH</b>.</dd><dd>Na⁺(g) + Cl⁻(g) → NaCl(s) &nbsp; ΔH = <b>−787</b> kJ mol⁻¹</dd></div>
+    </div>
+    <div class="trick"><span class="tt">Memory trick</span><p><b>D</b>issociation = <b>D</b>emolish: costs energy (+). <b>F</b>ormation = <b>F</b>alls together: gives energy out (−). Same number, opposite sign.</p></div>
+    <button class="listen" type="button">Read aloud</button>
+  </div>
+
+  <div class="card">
+    <div class="card-h"><h3>Pull it apart, build it back</h3><span class="tag extra">Extra help · model</span></div>
+    <p class="small">Press the two big buttons and watch the energy bar and the sign of ΔH. Try MgO too: its numbers are huge. Section C explains why.</p>
+    <div class="lat3d" data-cmp="NaCl"></div>
+  </div>
+
+  <div class="card" data-read>
+    <div class="card-h"><h3>The exact definitions</h3><span class="tag new">Not in your notes yet</span></div>
+    <dl class="def"><dt>Lattice enthalpy of formation</dt><dd>The enthalpy change when <b>1 mole</b> of a <b>solid ionic compound</b> is formed from its <b>gaseous ions</b>.</dd></dl>
+    <dl class="def"><dt>Lattice enthalpy of dissociation</dt><dd>The enthalpy change when <b>1 mole</b> of a <b>solid ionic compound</b> is separated into its <b>gaseous ions</b>.</dd></dl>
+    <div class="tip"><b>Where marks go</b>“1 mole”, “gaseous ions” and the state symbols: <b>(g)</b> on the ions, <b>(s)</b> on the lattice. For MgCl₂: Mg²⁺(g) + 2Cl⁻(g) → MgCl₂(s).</div>
+  </div>
+
+  <h3 style="margin-top:.5rem">Check B</h3>
+  <div class="card matcher" data-q="B1" data-label="B · Which equation is which" data-win="All sorted, including the trap.">
+    <div class="card-h"><span class="tag new">New question</span></div>
+    <p class="qtext">Which enthalpy change does each equation show?</p>
+    <div class="match">
+      <span class="m-l">KBr(s) → K⁺(g) + Br⁻(g)</span><select aria-label="KBr breaking" data-answer="d"><option value="">Choose…</option><option value="f">Lattice formation</option><option value="d">Lattice dissociation</option><option value="n">Neither</option></select>
+      <span class="m-l">Mg²⁺(g) + 2Cl⁻(g) → MgCl₂(s)</span><select aria-label="MgCl2 forming" data-answer="f"><option value="">Choose…</option><option value="f">Lattice formation</option><option value="d">Lattice dissociation</option><option value="n">Neither</option></select>
+      <span class="m-l">Na(s) + ½Cl₂(g) → NaCl(s)</span><select aria-label="From elements" data-answer="n"><option value="">Choose…</option><option value="f">Lattice formation</option><option value="d">Lattice dissociation</option><option value="n">Neither</option></select>
+    </div>
+    <div class="row"><button class="btn" data-mcheck>Check</button></div><div class="fb" hidden aria-live="polite"></div>
+    <p class="small muted">The trap: Na(s) + ½Cl₂(g) starts from <b>elements</b>, not gaseous ions. That is the enthalpy of formation of NaCl, not a lattice enthalpy.</p></div>
+  <div class="card mcq" data-q="B2" data-label="B · Sign of dissociation" data-answer="a">
+    <div class="card-h"><span class="tag new">New question</span></div>
+    <p class="qtext">The lattice enthalpy of formation of KCl is −701 kJ mol⁻¹. What is its lattice enthalpy of dissociation?</p>
+    <div class="opts">
+      <button data-o="a" data-fb="Correct. Same size, opposite sign: breaking the lattice takes in what forming it gave out.">+701 kJ mol⁻¹</button>
+      <button data-o="b" data-fb="Dissociation is breaking the lattice, which always needs energy in, so it must be positive.">−701 kJ mol⁻¹</button>
+      <button data-o="c" data-fb="It doesn’t halve. Same size, opposite sign.">+350.5 kJ mol⁻¹</button>
+    </div><div class="fb" hidden aria-live="polite"></div></div>
+
+  <div class="done-row"><button class="btn solid" data-complete="B">Mark section B done</button><span class="small muted">A good place for a break.</span></div>
+  <div class="pager"><button class="btn quiet" data-go="A">← Section A</button><button class="btn" data-go="C">Section C →</button></div>
+</section>
+
+<!-- ============ C ============ -->
+<section class="screen stack" data-sec="C" data-name="C · CRAM" data-blurb="Compare two different compounds with Charge, Radius, Attraction, More." hidden>
+  <p class="eyebrow">Section C · about 8 minutes · the big one</p>
+  <h2>CRAM: comparing different compounds</h2>
+
+  <div class="card" data-read>
+    <div class="card-h"><h3>Stronger bonds, bigger numbers</h3><span class="tag notes">Class notes · p37</span></div>
+    <p>How exothermic or endothermic a lattice enthalpy is depends on <b>how strong the ionic bonding is</b>. Stronger bonding needs more energy to break, so it gives a <b>more exothermic</b> lattice enthalpy of formation and a <b>more endothermic</b> lattice enthalpy of dissociation.</p>
+    <p>The strength of ionic bonding depends on:</p>
+    <div class="crambox">
+      <b class="k">C</b><span><b>Charge</b> on the ions: <b>higher charge</b> → stronger attraction.</span>
+      <b class="k">R</b><span><b>Radius</b> (size) of the ions: <b>smaller ions</b> sit <b>closer together</b> → stronger attraction.</span>
+      <b class="k">A</b><span><b>Attraction</b> between the pair of ions: say which pair attracts more strongly.</span>
+      <b class="k">M</b><span><b>More</b>: say which compound has the more exothermic (formation) or more endothermic (dissociation) lattice enthalpy.</span>
+    </div>
+    <div class="trick"><span class="tt">Pattern to spot</span><p><b>Small and highly charged = strong.</b> Charge usually matters more than size: MgO (2+ and 2−) is about <b>5 times</b> NaCl.</p></div>
+    <button class="listen" type="button">Read aloud</button>
+  </div>
+
+  <div class="card">
+    <div class="card-h"><h3>The sodium halides</h3><span class="tag notes">Class notes · p37</span></div>
+    <div class="fig narrow"><svg viewBox="0 0 400 220" role="img" aria-labelledby="halT"><title id="halT">Na⁺ paired with Cl⁻, Br⁻ and I⁻. As the halide gets bigger, the lattice enthalpy of formation gets less exothermic: −787, −751, −705 kJ per mol.</title>
+      <g font-size="13" font-weight="700" text-anchor="middle" fill="#fff">
+        <circle cx="40" cy="40" r="16" fill="#8f7cd6"/><text x="40" y="45">Na⁺</text><circle cx="85" cy="40" r="29" fill="#2fae4f"/><text x="85" y="45">Cl⁻</text>
+        <circle cx="40" cy="110" r="16" fill="#8f7cd6"/><text x="40" y="115">Na⁺</text><circle cx="88" cy="110" r="32" fill="#b5582e"/><text x="88" y="115">Br⁻</text>
+        <circle cx="40" cy="185" r="16" fill="#8f7cd6"/><text x="40" y="190">Na⁺</text><circle cx="92" cy="185" r="35" fill="#7b4aa6"/><text x="92" y="190">I⁻</text></g>
+      <g font-size="15" font-weight="700" style="fill:var(--ink)"><text x="150" y="45">−787</text><text x="150" y="115">−751</text><text x="150" y="190">−705</text></g>
+      <line x1="215" x2="215" y1="30" y2="195" stroke="var(--muted)" stroke-width="3" marker-end="url(#ah)"/>
+      <g font-size="12" style="fill:var(--muted)"><text x="228" y="60">anion gets bigger</text><text x="228" y="78">→ ions further apart</text><text x="228" y="96">→ weaker attraction</text><text x="228" y="114">→ less exothermic</text><text x="228" y="150">kJ mol⁻¹, lattice</text><text x="228" y="166">enthalpy of formation</text></g>
+    </svg></div>
+  </div>
+
+  <div class="card" data-q="C1" data-label="C · NaCl vs NaI (3 marks)">
+    <div class="card-h"><span class="tag orig">Original question · p37</span><span class="marks">[3 marks]</span></div>
+    <p class="qtext">Explain why sodium chloride has a more exothermic lattice enthalpy of formation than sodium iodide.</p>
+    <textarea aria-label="Your answer"></textarea>
+    <div class="hintbox" data-hints='["C: compare the charges of Cl⁻ and I⁻.","R: which is smaller?","A then M: which pair attracts more, so which is more exothermic?"]'><button class="btn quiet" data-hint>Show a hint</button></div>
+    <button class="btn" data-model>Compare with model answer</button>
+    <div class="reveal-body" hidden><ol class="clean">
+      <li><b>C</b> · Cl⁻ and I⁻ have the <b>same charge</b>.</li>
+      <li><b>R</b> · Cl⁻ is <b>smaller</b> than I⁻ (so the ions are closer together). ✔</li>
+      <li><b>A</b> · So there is <b>stronger attraction between Na⁺ and Cl⁻</b> than between Na⁺ and I⁻. ✔</li>
+      <li><b>M</b> · So NaCl has the <b>more exothermic</b> lattice enthalpy of formation. ✔</li></ol>
+      <p class="small muted">Her answer in the notes follows CRAM exactly. Full marks.</p></div></div>
+
+  <div class="card" data-q="C2" data-label="C · NaCl vs AlCl₃ (3 marks)">
+    <div class="card-h"><span class="tag orig">Original question · p38</span><span class="marks">[3 marks]</span></div>
+    <p class="qtext">Predict which ionic compound, between sodium chloride and aluminium chloride, will have the most endothermic lattice enthalpy of dissociation.</p>
+    <textarea aria-label="Your answer"></textarea>
+    <button class="btn" data-model>Compare with model answer</button>
+    <div class="reveal-body" hidden><ol class="clean">
+      <li><b>C</b> · Al³⁺ has a <b>greater charge</b> than Na⁺. ✔</li>
+      <li><b>R</b> · Al³⁺ has a <b>smaller radius</b> than Na⁺.</li>
+      <li><b>A</b> · So Cl⁻ is <b>more strongly attracted</b> to Al³⁺ than to Na⁺. ✔</li>
+      <li><b>M</b> · So <b>AlCl₃</b> has the more endothermic lattice enthalpy of dissociation. ✔</li></ol>
+      <p class="small muted">Extra fact: Al³⁺ is so small and highly charged that real AlCl₃ has a lot of covalent character (Section D). For this “predict” question, CRAM is what is wanted.</p></div></div>
+
+  <div class="card">
+    <div class="card-h"><h3>CRAM builder: try any pair</h3><span class="tag extra">Extra help · model</span></div>
+    <p class="small">Pick two compounds that share an ion. The ions are drawn to scale. Guess first, then press <b>Next CRAM step</b> to build a full-mark answer. Switch between formation and dissociation to see how the last line changes. Then try <b>NaCl vs AgCl</b>…</p>
+    <div class="cram" data-a="NaCl" data-b="NaI"></div>
+  </div>
+
+  <div class="card" data-read>
+    <div class="card-h"><h3>Words that win and lose marks</h3><span class="tag extra">Extra help</span></div>
+    <div class="map" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+      <div class="def"><dt>✔ Use</dt><dd><b>ions</b> (with charges: Na⁺, Cl⁻) · <b>electrostatic attraction</b> · <b>oppositely charged</b> · <b>smaller ionic radius / closer together</b> · compare <b>both</b> compounds in every line</dd></div>
+      <div class="def"><dt>✘ Avoid</dt><dd>atoms or molecules · intermolecular forces · “chlorine is smaller” (say chlor<b>ide ion</b>) · covalent character (that’s a different question) · only describing one compound</dd></div>
+    </div>
+  </div>
+
+  <h3 style="margin-top:.5rem">Check C</h3>
+  <div class="card mcq" data-q="C3" data-label="C · Most exothermic halide" data-answer="a">
+    <div class="card-h"><span class="tag new">New question</span></div>
+    <p class="qtext">Which has the most exothermic lattice enthalpy of formation?</p>
+    <div class="opts"><button data-o="a" data-fb="Correct. F⁻ is the smallest halide ion, so the ions are closest together.">NaF</button><button data-o="b" data-fb="Cl⁻ is bigger than F⁻.">NaCl</button><button data-o="c" data-fb="Br⁻ is bigger than F⁻ and Cl⁻.">NaBr</button><button data-o="d" data-fb="I⁻ is the largest, so this is the least exothermic.">NaI</button></div><div class="fb" hidden aria-live="polite"></div></div>
+  <div class="card mcq" data-q="C4" data-label="C · MgO vs CaO" data-answer="b">
+    <div class="card-h"><span class="tag new">New question</span></div>
+    <p class="qtext">MgO and CaO. Which line is the correct “R” step of a CRAM answer?</p>
+    <div class="opts"><button data-o="a" data-fb="Both are 2+, so charge doesn’t separate them, and that would be the C step anyway.">Mg²⁺ has a higher charge than Ca²⁺</button><button data-o="b" data-fb="Correct. Same charge, so radius decides it.">Mg²⁺ has a smaller ionic radius than Ca²⁺</button><button data-o="c" data-fb="Talk about ions, not atoms. And Mg is the smaller one.">Magnesium atoms are bigger than calcium atoms</button></div><div class="fb" hidden aria-live="polite"></div></div>
+  <div class="card" data-q="C5" data-label="C · KF vs KCl (3 marks)">
+    <div class="card-h"><span class="tag new">New question</span><span class="marks">[3 marks]</span></div>
+    <p class="qtext">Explain why the lattice enthalpy of dissociation of potassium fluoride is more endothermic than that of potassium chloride.</p>
+    <textarea aria-label="Your answer"></textarea>
+    <button class="btn" data-model>Compare with model answer</button>
+    <div class="reveal-body" hidden><ol class="clean"><li>F⁻ and Cl⁻ have the <b>same charge</b>, but <b>F⁻ is smaller</b> than Cl⁻. ✔</li><li>So there is <b>stronger attraction between K⁺ and F⁻</b> than between K⁺ and Cl⁻. ✔</li><li>So <b>more energy is needed</b> to separate the ions: KF’s lattice enthalpy of dissociation is more endothermic. ✔</li></ol></div></div>
+
+  <div class="done-row"><button class="btn solid" data-complete="C">Mark section C done</button><span class="small muted">The hardest bit is done. Have a break.</span></div>
+  <div class="pager"><button class="btn quiet" data-go="B">← Section B</button><button class="btn" data-go="D">Section D →</button></div>
+</section>
+
+<!-- ============ D ============ -->
+<section class="screen stack" data-sec="D" data-name="D · Covalent character" data-blurb="When the cation distorts the anion: play with polarisation." hidden>
+  <p class="eyebrow">Section D · about 6 minutes</p>
+  <h2>Covalent character</h2>
+
+  <div class="card" data-read>
+    <div class="card-h"><h3>When ions aren’t perfect spheres</h3><span class="tag notes">Class notes · p39</span></div>
+    <p>Many ionic substances have bonding that is <b>partly covalent</b>. This happens when the <b>positive ion polarises (distorts) the negative ion</b>: it pulls some of the anion’s electron density towards itself, so the electrons are <b>partly shared</b>.</p>
+    <div class="fig narrow"><svg viewBox="0 0 420 140" role="img" aria-label="Left: a small cation next to a round anion, ionic bonding. Right: the anion is egg-shaped, pulled towards the cation, ionic bonding with some covalent character.">
+      <g font-size="12" font-weight="700" text-anchor="middle">
+        <circle cx="45" cy="60" r="20" fill="#8f7cd6"/><text x="45" y="64" fill="#fff">+</text><circle cx="110" cy="60" r="38" fill="#2fae4f"/><text x="110" y="64" fill="#fff">−</text>
+        <text x="80" y="125" style="fill:var(--ink)">ionic bonding</text>
+        <circle cx="255" cy="60" r="20" fill="#8f7cd6"/><text x="255" y="64" fill="#fff">+</text>
+        <path d="M278 60 C278 45 300 22 330 22 C352 22 368 40 368 60 C368 80 352 98 330 98 C300 98 278 75 278 60 Z" fill="#2fae4f"/><ellipse cx="277" cy="60" rx="11" ry="9" fill="#ffcf33" opacity=".7"/><text x="335" y="64" fill="#fff">−</text>
+        <text x="310" y="125" style="fill:var(--ink)">ionic with some covalent character</text></g></svg></div>
+    <p><b>What it does:</b> covalent character <b>strengthens</b> the bonding. The partly shared electrons add extra attraction <b>on top of</b> the ionic attraction, so the lattice is held together more strongly than a purely ionic model predicts.</p>
+    <div class="warn"><b>Correction to the notes</b>The notes give the reason as “covalent bonds are the strongest type of chemical bond”. That isn’t true in general. Write instead: <i>the partial sharing of electrons adds extra attraction, so the bonding is stronger than if it were purely ionic.</i></div>
+    <button class="listen" type="button">Read aloud</button>
+  </div>
+
+  <div class="card" data-read>
+    <div class="card-h"><h3>Which compounds get covalent character?</h3><span class="tag notes">Class notes · p39</span></div>
+    <div class="map" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+      <div class="def"><dt>Positive ion (cation)</dt><dd><b>Small</b> with a <b>high charge</b> → strongly <b>polarising</b>. Its charge is concentrated, so it pulls hard on nearby electrons. E.g. Al³⁺, Mg²⁺, Li⁺.</dd></div>
+      <div class="def"><dt>Negative ion (anion)</dt><dd><b>Large</b> with a <b>high charge</b> → easily <b>polarised</b>. Its outer electrons are far from the nucleus and easy to pull. E.g. I⁻, S²⁻.</dd></div>
+    </div>
+    <div class="trick"><span class="tt">Memory trick</span><p>A <b>small, angry cation</b> bullies a <b>big, squishy anion</b>. Small + angry (high charge) pulls; big + squishy gets pulled.</p></div>
+  </div>
+
+  <div class="card">
+    <div class="card-h"><h3>Polarise it yourself</h3><span class="tag extra">Extra help · model</span></div>
+    <p class="small">Pick a cation and an anion. Watch the anion’s electron cloud stretch towards the cation, and the meter fill. Try K⁺ with F⁻, then Al³⁺ with I⁻.</p>
+    <div class="polar" data-cat="Na+" data-an="Cl-"></div>
+  </div>
+
+  <h3 style="margin-top:.5rem">Check D</h3>
+  <div class="card matcher" data-q="D1" data-label="D · Most covalent character (quick check)" data-win="All three right.">
+    <div class="card-h"><span class="tag orig">Original question · p39 quick check</span></div>
+    <p class="qtext">For each pair of compounds, choose which one has the most covalent character.</p>
+    <div class="match">
+      <span class="m-l">NaCl vs NaF</span><select aria-label="NaCl vs NaF" data-answer="a"><option value="">Choose…</option><option value="a">NaCl</option><option value="b">NaF</option></select>
+      <span class="m-l">NaCl vs MgCl₂</span><select aria-label="NaCl vs MgCl2" data-answer="b"><option value="">Choose…</option><option value="a">NaCl</option><option value="b">MgCl₂</option></select>
+      <span class="m-l">NaCl vs KCl</span><select aria-label="NaCl vs KCl" data-answer="a"><option value="">Choose…</option><option value="a">NaCl</option><option value="b">KCl</option></select>
+    </div>
+    <div class="row"><button class="btn" data-mcheck>Check</button></div><div class="fb" hidden aria-live="polite"></div>
+    <p class="small muted">Why: Cl⁻ is larger than F⁻ (easier to polarise). Mg²⁺ is smaller with a higher charge than Na⁺. Na⁺ is smaller than K⁺. Her answers in the notes are all right.</p></div>
+  <div class="card mcq" data-q="D2" data-label="D · Most covalent of four" data-answer="d">
+    <div class="card-h"><span class="tag new">New question</span></div>
+    <p class="qtext">Which compound has the most covalent character?</p>
+    <div class="opts"><button data-o="a" data-fb="K⁺ is big with a low charge, F⁻ is small: about as ionic as it gets.">KF</button><button data-o="b" data-fb="Na⁺ is only weakly polarising.">NaI</button><button data-o="c" data-fb="Mg²⁺ is polarising, but F⁻ is small and hard to distort.">MgF₂</button><button data-o="d" data-fb="Correct. A small 3+ cation with a large, easily polarised anion.">AlI₃</button></div><div class="fb" hidden aria-live="polite"></div></div>
+
+  <div class="done-row"><button class="btn solid" data-complete="D">Mark section D done</button><span class="small muted">You can take a break here.</span></div>
+  <div class="pager"><button class="btn quiet" data-go="C">← Section C</button><button class="btn" data-go="E">Section E →</button></div>
+</section>
+
+<!-- ============ E ============ -->
+<section class="screen stack" data-sec="E" data-name="E · Model vs Born–Haber" data-blurb="Theoretical vs experimental values, and what the gap tells you." hidden>
+  <p class="eyebrow">Section E · about 6 minutes</p>
+  <h2>Perfect ionic model vs Born–Haber cycle</h2>
+
+  <div class="card" data-read>
+    <div class="card-h"><h3>Two ways to get a lattice enthalpy</h3><span class="tag notes">Class notes · p38, p40</span></div>
+    <div class="map" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+      <div class="def"><dt>Perfect ionic model · theoretical</dt><dd>Calculated from the charges and sizes of the ions. It <b>assumes</b>:</dd><dd>• the ions are <b>perfect spheres</b><br>• the ions <b>can’t be polarised</b> (distorted)<br>• the bonding is <b>100% ionic</b> (0% covalent character)</dd></div>
+      <div class="def"><dt>Born–Haber cycle · experimental</dt><dd>Worked out from <b>experimental data</b>, so it gives the <b>true value</b>. It automatically <b>includes any covalent character</b>.</dd></div>
+    </div>
+    <p>Covalent character makes the real bonding <b>stronger</b>. The perfect ionic model ignores it, so it <b>predicts the bonding to be weaker</b> than it really is. So:</p>
+    <div class="bigrule">Born–Haber value bigger than perfect ionic model value → there is covalent character. The bigger the gap, the more covalent character.</div>
+    <div class="trick"><span class="tt">Phrase that works for both directions</span><p>Say the Born–Haber value is <b>“larger in magnitude”</b> (bigger number). That is “more exothermic” for formation and “more endothermic” for dissociation, so you can’t get the sign wrong.</p></div>
+    <button class="listen" type="button">Read aloud</button>
+  </div>
+
+  <div class="card picker" data-read data-order="cacl kcl agcl">
+    <div class="card-h"><h3>Read the gap</h3><span class="tag notes">Class notes · p41 data</span></div>
+    <div class="tablewrap"><table class="notes"><thead><tr><th>Lattice enthalpy of dissociation / kJ mol⁻¹</th><th>Perfect ionic model</th><th>Born–Haber cycle</th><th>Gap</th></tr></thead>
+      <tbody><tr><td>Calcium chloride</td><td>2223</td><td>2237</td><td>0.6%</td></tr><tr><td>Potassium chloride</td><td>690</td><td>701</td><td>1.6%</td></tr><tr><td>Silver chloride</td><td>770</td><td>905</td><td><b>17.5%</b></td></tr></tbody></table></div>
+    <div class="fig narrow"><svg viewBox="0 0 400 130" role="img" aria-label="Bar chart of the percentage gap: calcium chloride 0.6%, potassium chloride 1.6%, silver chloride 17.5%">
+      <g font-size="12" style="fill:var(--ink)"><text x="0" y="30">CaCl₂</text><text x="0" y="65">KCl</text><text x="0" y="100">AgCl</text></g>
+      <rect x="60" y="18" width="10" height="18" fill="var(--leaf)"/><rect x="60" y="53" width="27" height="18" fill="var(--leaf)"/><rect x="60" y="88" width="300" height="18" fill="var(--sun-fill)"/>
+      <g font-size="12" font-weight="700" style="fill:var(--ink)"><text x="76" y="31">0.6%</text><text x="93" y="66">1.6%</text><text x="300" y="101" style="fill:#16241d">17.5%</text></g>
+      <text x="60" y="126" font-size="11" style="fill:var(--muted)">how much bigger the Born–Haber value is</text></svg></div>
+    <div class="chips" role="group" aria-label="Compound"><button data-pick="cacl">CaCl₂</button><button data-pick="kcl">KCl</button><button data-pick="agcl">AgCl</button></div>
+    <div class="fb explain picker-out" aria-live="polite">Tap a compound to read its gap.</div>
+    <template data-key="cacl"><b>CaCl₂: 2223 vs 2237.</b> Very similar, so there is <b>very little covalent character</b>. The perfect ionic model works well.</template>
+    <template data-key="kcl"><b>KCl: 690 vs 701.</b> Very similar: <b>almost perfectly ionic</b>. K⁺ is big with a low charge, so it hardly polarises Cl⁻.</template>
+    <template data-key="agcl"><b>AgCl: 770 vs 905.</b> A <b>big gap</b>: the real bonding is much stronger than the model predicts, so AgCl has <b>significant covalent character</b>. Ag⁺ polarises Cl⁻.</template>
+    <div class="row"><button class="btn" data-walk>Go through them all</button></div>
+  </div>
+
+  <h3 style="margin-top:.5rem">Check E</h3>
+  <div class="card" data-q="E1" data-label="E · Model vs Born–Haber with covalent character">
+    <div class="card-h"><span class="tag orig">Original question · p40 Q1</span><span class="marks">[2 marks]</span></div>
+    <p class="qtext">When an ionic compound has covalent character, how will its lattice enthalpy be different when calculated using the perfect ionic model compared to a Born–Haber cycle?</p>
+    <textarea aria-label="Your answer"></textarea>
+    <button class="btn" data-model>Compare with model answer</button>
+    <div class="reveal-body" hidden><ol class="clean"><li>The <b>Born–Haber value will be larger</b> (more exothermic for formation, more endothermic for dissociation) than the perfect ionic model value. ✔</li><li>Because covalent character makes the bonding <b>stronger</b>, and the perfect ionic model <b>doesn’t account for it</b>. ✔</li></ol>
+      <p class="small muted">Her notes answer (“more exothermic”) is right for formation. Adding the reason gets the second mark.</p></div></div>
+  <div class="card" data-q="E2" data-label="E · Which compounds agree">
+    <div class="card-h"><span class="tag orig">Original question · p40 Q2</span><span class="marks">[2 marks]</span></div>
+    <p class="qtext">What type of ionic compound will have very similar values for its lattice enthalpy when calculated using both the perfect ionic model and a Born–Haber cycle?</p>
+    <textarea aria-label="Your answer"></textarea>
+    <button class="btn" data-model>Compare with model answer</button>
+    <div class="reveal-body" hidden><ol class="clean"><li>One with <b>no (or very little) covalent character</b>, i.e. almost purely ionic. ✔</li><li>The <b>cation is large with a low charge</b> and the <b>anion is small with a low charge</b> (e.g. KF). ✔</li></ol>
+      <p class="small muted">Her notes answer is exactly this. Note it is the <b>opposite</b> of the covalent character list in Section D.</p></div></div>
+  <div class="card mcq" data-q="E3" data-label="E · Experimental or theoretical" data-answer="b">
+    <div class="card-h"><span class="tag new">New question</span></div>
+    <p class="qtext">Why is the Born–Haber value taken as the true lattice enthalpy?</p>
+    <div class="opts"><button data-o="a" data-fb="It doesn’t assume anything about bonding. That’s the point.">It assumes the ions are perfect spheres</button><button data-o="b" data-fb="Correct. It comes from measured data, so any covalent character is already included.">It uses experimental data, so it includes any covalent character</button><button data-o="c" data-fb="Not always: when there is covalent character it is bigger, not smaller.">It is always smaller than the perfect ionic value</button></div><div class="fb" hidden aria-live="polite"></div></div>
+
+  <div class="done-row"><button class="btn solid" data-complete="E">Mark section E done</button><span class="small muted">A good place for a break.</span></div>
+  <div class="pager"><button class="btn quiet" data-go="D">← Section D</button><button class="btn" data-go="F">Section F →</button></div>
+</section>
+
+<!-- ============ F ============ -->
+<section class="screen stack" data-sec="F" data-name="F · CRAM or covalent?" data-blurb="Pick the right tool for the question. The notes’ three data questions." hidden>
+  <p class="eyebrow">Section F · about 6 minutes</p>
+  <h2>CRAM or covalent character?</h2>
+
+  <div class="card" data-read>
+    <div class="card-h"><h3>The decision students get wrong</h3><span class="tag notes">Class notes · p41</span></div>
+    <div class="tablewrap"><table class="notes"><thead><tr><th>CRAM</th><th>Covalent character</th></tr></thead>
+      <tbody><tr><td>Explains differences in lattice enthalpies for <b>different ionic compounds</b>.</td><td>Explains differences in lattice enthalpies for the <b>same compound</b> calculated by <b>different methods</b> (perfect ionic model vs Born–Haber cycle).</td></tr></tbody></table></div>
+    <div class="trick"><span class="tt">One question to ask</span><p><b>How many compounds are in the question?</b> Two compounds → CRAM. One compound, two numbers → covalent character.</p></div>
+  </div>
+
+  <div class="card matcher" data-q="F1" data-label="F · Pick the tool" data-win="Right tool every time.">
+    <div class="card-h"><span class="tag new">New question</span></div>
+    <p class="qtext">Which idea should you use to answer each question?</p>
+    <div class="match">
+      <span class="m-l">Why is MgO’s lattice enthalpy bigger than NaF’s?</span><select aria-label="MgO vs NaF" data-answer="c"><option value="">Choose…</option><option value="c">CRAM</option><option value="v">Covalent character</option></select>
+      <span class="m-l">Why is AgBr’s Born–Haber value 130 kJ mol⁻¹ more than its theoretical value?</span><select aria-label="AgBr" data-answer="v"><option value="">Choose…</option><option value="c">CRAM</option><option value="v">Covalent character</option></select>
+      <span class="m-l">Why is LiF’s lattice enthalpy more exothermic than KF’s?</span><select aria-label="LiF vs KF" data-answer="c"><option value="">Choose…</option><option value="c">CRAM</option><option value="v">Covalent character</option></select>
+      <span class="m-l">Why do the two values for NaCl almost agree?</span><select aria-label="NaCl two values" data-answer="v"><option value="">Choose…</option><option value="c">CRAM</option><option value="v">Covalent character</option></select>
+    </div>
+    <div class="row"><button class="btn" data-mcheck>Check</button></div><div class="fb" hidden aria-live="polite"></div></div>
+
+  <div class="card" data-read>
+    <div class="card-h"><h3>The data for the next three questions</h3><span class="tag notes">Class notes · p41</span></div>
+    <div class="tablewrap"><table class="notes"><thead><tr><th>Lattice enthalpy of dissociation / kJ mol⁻¹</th><th>Perfect ionic model</th><th>Born–Haber cycle</th></tr></thead>
+      <tbody><tr><td>Calcium chloride</td><td>2223</td><td>2237</td></tr><tr><td>Potassium chloride</td><td>690</td><td>701</td></tr><tr><td>Silver chloride</td><td>770</td><td>905</td></tr></tbody></table></div>
+  </div>
+  <div class="card" data-q="F2" data-label="F · CaCl₂ vs KCl, perfect ionic model (4 marks)">
+    <div class="card-h"><span class="tag orig">Original question · p42 Q1</span><span class="marks">[4 marks]</span></div>
+    <p class="qtext">How would you explain the difference between the lattice enthalpies of dissociation calculated using the perfect ionic model for calcium chloride and potassium chloride?</p>
+    <textarea aria-label="Your answer"></textarea>
+    <div class="hintbox" data-hints='["Two different compounds → which tool?","Compare Ca²⁺ and K⁺: charge, then radius.","Finish with “so CaCl₂ has the more endothermic…”"]'><button class="btn quiet" data-hint>Show a hint</button></div>
+    <button class="btn" data-model>Compare with model answer</button>
+    <div class="reveal-body" hidden><ol class="clean"><li><b>C</b> · Ca²⁺ has a <b>higher charge</b> than K⁺. ✔</li><li><b>R</b> · Ca²⁺ has a <b>smaller ionic radius</b> than K⁺. ✔</li><li><b>A</b> · So there is <b>stronger attraction between Ca²⁺ and Cl⁻</b> than between K⁺ and Cl⁻. ✔</li><li><b>M</b> · So CaCl₂ has the <b>more endothermic</b> lattice enthalpy of dissociation. ✔</li></ol>
+      <p class="small muted">Her notes answer is right. (She crossed out “same charge” at first: good catch.)</p></div></div>
+  <div class="card" data-q="F3" data-label="F · CaCl₂ two methods">
+    <div class="card-h"><span class="tag orig">Original question · p42 Q2</span><span class="marks">[2 marks]</span></div>
+    <p class="qtext">Compare the lattice enthalpies of dissociation for calcium chloride calculated using the perfect ionic model and a Born–Haber cycle. What does this tell you about calcium chloride?</p>
+    <textarea aria-label="Your answer"></textarea>
+    <button class="btn" data-model>Compare with model answer</button>
+    <div class="reveal-body" hidden><ol class="clean"><li>The values are <b>very similar</b> (2223 and 2237 kJ mol⁻¹; the Born–Haber value is only slightly bigger). ✔</li><li>So calcium chloride has <b>very little covalent character</b>: it is almost perfectly ionic. ✔</li></ol></div></div>
+  <div class="card" data-q="F4" data-label="F · AgCl two methods">
+    <div class="card-h"><span class="tag orig">Original question · p42 Q3</span><span class="marks">[2 marks]</span></div>
+    <p class="qtext">Compare the lattice enthalpies of dissociation for silver chloride calculated using the perfect ionic model and a Born–Haber cycle. What does this tell you about silver chloride?</p>
+    <textarea aria-label="Your answer"></textarea>
+    <button class="btn" data-model>Compare with model answer</button>
+    <div class="reveal-body" hidden><ol class="clean"><li>The Born–Haber value (905) is <b>much larger</b> than the perfect ionic value (770). ✔</li><li>So silver chloride has <b>significant covalent character</b>: Ag⁺ polarises Cl⁻, which strengthens the bonding. ✔</li></ol>
+      <p class="small muted">“Fair amount” in her notes is the right idea. Say <b>which value is bigger</b> to make the comparison mark safe.</p></div></div>
+
+  <div class="done-row"><button class="btn solid" data-complete="F">Mark section F done</button><span class="small muted">Nearly there.</span></div>
+  <div class="pager"><button class="btn quiet" data-go="E">← Section E</button><button class="btn" data-go="G">Section G →</button></div>
+</section>
+
+<!-- ============ G ============ -->
+<section class="screen stack" data-sec="G" data-name="G · Exam practice" data-blurb="New AQA-style questions mixing CRAM and covalent character." hidden>
+  <p class="eyebrow">Section G · about 8 minutes · exam style</p>
+  <h2>Exam practice</h2>
+  <p class="small">Each question: decide <b>CRAM or covalent character</b> first. Write your answer, then compare.</p>
+
+  <div class="card" data-q="G1" data-label="G · MgO vs CaO (3 marks)">
+    <div class="card-h"><span class="tag new">New question</span><span class="marks">[3 marks]</span></div>
+    <p class="qtext">The lattice enthalpy of dissociation of magnesium oxide is +3791 kJ mol⁻¹ and that of calcium oxide is +3401 kJ mol⁻¹. Explain this difference.</p>
+    <textarea aria-label="Your answer"></textarea>
+    <button class="btn" data-model>Compare with model answer</button>
+    <div class="reveal-body" hidden><ol class="clean"><li>Mg²⁺ and Ca²⁺ have the same charge, but <b>Mg²⁺ is smaller</b>. ✔</li><li>So there is <b>stronger attraction between Mg²⁺ and O²⁻</b> (ions closer together). ✔</li><li>So <b>more energy is needed to separate</b> the ions in MgO. ✔</li></ol></div></div>
+
+  <div class="card" data-q="G2" data-label="G · Predict the bigger gap (3 marks)">
+    <div class="card-h"><span class="tag new">New question</span><span class="marks">[3 marks]</span></div>
+    <p class="qtext">Predict whether sodium fluoride or magnesium iodide will show the bigger difference between its Born–Haber and perfect ionic model lattice enthalpies. Explain your answer.</p>
+    <textarea aria-label="Your answer"></textarea>
+    <button class="btn" data-model>Compare with model answer</button>
+    <div class="reveal-body" hidden><ol class="clean"><li><b>Magnesium iodide</b>. ✔</li><li>Mg²⁺ is <b>smaller with a higher charge</b> than Na⁺, so it is <b>more polarising</b>. ✔</li><li>I⁻ is <b>larger</b> than F⁻, so it is <b>more easily polarised</b>: MgI₂ has more covalent character. ✔</li></ol></div></div>
+
+  <div class="card" data-q="G3" data-label="G · The silver twist (2 marks)">
+    <div class="card-h"><span class="tag new">New question</span><span class="marks">[2 marks]</span></div>
+    <p class="qtext">Ag⁺ (115 pm) is larger than Na⁺ (102 pm), yet the Born–Haber lattice enthalpy of dissociation of AgCl (+905 kJ mol⁻¹) is larger than that of NaCl (+787 kJ mol⁻¹). Suggest why.</p>
+    <textarea aria-label="Your answer"></textarea>
+    <div class="hintbox" data-hints='["CRAM predicts NaCl should be bigger. So what is CRAM missing?","Born–Haber values are experimental: they include something the size argument ignores."]'><button class="btn quiet" data-hint>Show a hint</button></div>
+    <button class="btn" data-model>Compare with model answer</button>
+    <div class="reveal-body" hidden><ol class="clean"><li>AgCl has much more <b>covalent character</b> than NaCl: Ag⁺ <b>polarises</b> the Cl⁻ ion. ✔</li><li>The partial sharing of electrons <b>strengthens the bonding</b> beyond purely ionic attraction, and the experimental (Born–Haber) value includes this. ✔</li></ol>
+      <p class="small muted">This is the case the CRAM builder in Section C calls a “twist”. Ag⁺ polarises more than its size suggests, which A-level doesn’t ask you to explain.</p></div></div>
+
+  <div class="card mcq" data-q="G4" data-label="G · Most similar values" data-answer="a">
+    <div class="card-h"><span class="tag new">New question</span></div>
+    <p class="qtext">For which compound would the perfect ionic model and Born–Haber values agree most closely?</p>
+    <div class="opts"><button data-o="a" data-fb="Correct. Large, 1+ cation and small, 1− anion: almost no polarisation.">KF</button><button data-o="b" data-fb="Ag⁺ polarises strongly and I⁻ is very large: lots of covalent character.">AgI</button><button data-o="c" data-fb="Al³⁺ is tiny with a 3+ charge: strongly polarising.">AlCl₃</button><button data-o="d" data-fb="Li⁺ is small and I⁻ is large: noticeable covalent character.">LiI</button></div><div class="fb" hidden aria-live="polite"></div></div>
+
+  <div class="card mcq" data-q="G5" data-label="G · Equation for MgCl₂ formation" data-answer="c">
+    <div class="card-h"><span class="tag new">New question</span></div>
+    <p class="qtext">Which equation represents the lattice enthalpy of formation of magnesium chloride?</p>
+    <div class="opts"><button data-o="a" data-fb="This starts from elements: that’s the enthalpy of formation, not lattice enthalpy.">Mg(s) + Cl₂(g) → MgCl₂(s)</button><button data-o="b" data-fb="This is lattice dissociation: it goes the other way.">MgCl₂(s) → Mg²⁺(g) + 2Cl⁻(g)</button><button data-o="c" data-fb="Correct. Gaseous ions → 1 mole of solid lattice.">Mg²⁺(g) + 2Cl⁻(g) → MgCl₂(s)</button><button data-o="d" data-fb="Ions must be gaseous (g), not aqueous: aqueous is about dissolving.">Mg²⁺(aq) + 2Cl⁻(aq) → MgCl₂(s)</button></div><div class="fb" hidden aria-live="polite"></div></div>
+
+  <div class="done-row"><button class="btn solid" data-complete="G">Mark section G done</button></div>
+  <div class="pager"><button class="btn quiet" data-go="F">← Section F</button><button class="btn" data-go="S">Summary →</button></div>
+</section>
+
+<!-- ============ SUMMARY ============ -->
+<section class="screen stack" data-sec="S" data-name="Summary &amp; quiz" data-blurb="The whole topic on one page, and a final quiz." hidden>
+  <p class="eyebrow">Summary</p>
+  <h2>The whole topic on one page</h2>
+  <div class="card" data-read>
+    <ol class="clean">
+      <li><b>Lattice enthalpy of dissociation</b>: 1 mol solid → gaseous ions, <b>endothermic (+)</b>. <b>Formation</b>: gaseous ions → 1 mol solid, <b>exothermic (−)</b>. Born–Haber cycles let you calculate it.</li>
+      <li><b>Comparing two different compounds → CRAM.</b> <b>C</b>harge, <b>R</b>adius, <b>A</b>ttraction, <b>M</b>ore. Higher charge and smaller ions → stronger attraction → bigger lattice enthalpy.</li>
+      <li><b>Perfect ionic model</b> (theoretical) assumes perfect spheres, no polarisation, 100% ionic. <b>Born–Haber</b> (experimental) gives the true value.</li>
+      <li><b>Covalent character</b>: a small, highly charged cation polarises a large, highly charged anion. Partial sharing of electrons strengthens the bonding.</li>
+      <li><b>Same compound, two values → covalent character.</b> Born–Haber larger than the model → covalent character. Values agree → almost purely ionic (large, low-charge cation; small, low-charge anion).</li>
+    </ol>
+    <button class="listen" type="button">Read aloud</button>
+  </div>
+  <div class="card"><h3>Want more practice?</h3><p class="small">The flashcards cover the whole topic at three levels.</p><div class="row"><a class="btn solid" href="flashcards.html" style="text-decoration:none">Open flashcards</a></div></div>
+
+  <h3>Final quiz</h3>
+  <div class="card mcq" data-q="Q1" data-label="Quiz · sign of formation" data-answer="b"><div class="card-h"><span class="tag new">New question</span></div>
+    <p class="qtext">1. Lattice enthalpies of formation are always…</p>
+    <div class="opts"><button data-o="a" data-fb="Forming a lattice releases energy.">positive</button><button data-o="b" data-fb="Correct. Attractions form, energy is released.">negative</button><button data-o="c" data-fb="It depends on the size, not the sign. The sign is always negative.">either, depending on the compound</button></div><div class="fb" hidden aria-live="polite"></div></div>
+  <div class="card mcq" data-q="Q2" data-label="Quiz · CRAM order" data-answer="c"><div class="card-h"><span class="tag new">New question</span></div>
+    <p class="qtext">2. What does the “A” in CRAM ask you to compare?</p>
+    <div class="opts"><button data-o="a" data-fb="That’s R.">The size of the ions</button><button data-o="b" data-fb="That’s M.">Which is more exothermic</button><button data-o="c" data-fb="Correct.">The attraction between the pairs of ions</button></div><div class="fb" hidden aria-live="polite"></div></div>
+  <div class="card mcq" data-q="Q3" data-label="Quiz · covalent cation" data-answer="a"><div class="card-h"><span class="tag new">New question</span></div>
+    <p class="qtext">3. Which cation is most polarising?</p>
+    <div class="opts"><button data-o="a" data-fb="Correct. Smallest, highest charge.">Al³⁺</button><button data-o="b" data-fb="Bigger and only 2+.">Ca²⁺</button><button data-o="c" data-fb="Big with a 1+ charge: weakly polarising.">K⁺</button></div><div class="fb" hidden aria-live="polite"></div></div>
+  <div class="card mcq" data-q="Q4" data-label="Quiz · gap meaning" data-answer="b"><div class="card-h"><span class="tag new">New question</span></div>
+    <p class="qtext">4. A compound’s Born–Haber lattice enthalpy is much larger than its perfect ionic model value. This shows that…</p>
+    <div class="opts"><button data-o="a" data-fb="Experimental data is the true value. The model is what’s off.">the Born–Haber data are wrong</button><button data-o="b" data-fb="Correct.">the compound has significant covalent character</button><button data-o="c" data-fb="A bigger value means stronger bonding, not weaker.">the ionic bonding is weaker than expected</button></div><div class="fb" hidden aria-live="polite"></div></div>
+  <div class="card mcq" data-q="Q5" data-label="Quiz · which tool" data-answer="a"><div class="card-h"><span class="tag new">New question</span></div>
+    <p class="qtext">5. “Explain why LiCl has a more endothermic lattice enthalpy of dissociation than KCl.” Which idea?</p>
+    <div class="opts"><button data-o="a" data-fb="Correct. Two different compounds.">CRAM</button><button data-o="b" data-fb="Covalent character is for one compound with two values.">Covalent character</button></div><div class="fb" hidden aria-live="polite"></div></div>
+
+  <div class="done-row"><button class="btn solid" data-complete="S">Mark lesson finished</button><button class="btn" data-go="R">Go to revision list</button></div>
+  <div class="pager"><button class="btn quiet" data-go="G">← Section G</button><a class="btn quiet" href="../" style="text-decoration:none">Back to Chemistry</a></div>
+</section>
+
+<!-- ============ REVISION ============ -->
+<section class="screen stack" data-sec="R" data-name="Revision" hidden>
+  <p class="eyebrow">Revision mode</p>
+  <h2>What to look at again</h2>
+  <p>Questions you got wrong, or marked "Not yet" or "Partly", appear here. Tap one to jump straight to it.</p>
+  <div id="revList" class="stack"></div>
+  <div class="card">
+    <h3>Your progress</h3>
+    <div id="progList" class="stack small"></div>
+  </div>
+  <div class="row"><button class="btn quiet" id="resetBtn">Clear all my progress</button><span id="resetConfirm" hidden class="row"><span class="small">Clear everything?</span><button class="btn" id="resetYes">Yes, clear</button><button class="btn quiet" id="resetNo">Keep it</button></span></div>
+</section>
+</main>
+
+<dialog id="settings" aria-labelledby="setH">
+  <h2 id="setH" style="font-size:1.25rem; margin-bottom:.5rem">Settings</h2>
+  <div class="set"><label id="szL">Text size</label><div class="chips" role="group" aria-labelledby="szL" data-setting="size"><button data-v="m">Normal</button><button data-v="l">Large</button><button data-v="xl">Extra large</button></div></div>
+  <div class="set"><label id="spL">Line spacing</label><div class="chips" role="group" aria-labelledby="spL" data-setting="spacing"><button data-v="normal">Normal</button><button data-v="wide">Wide</button></div></div>
+  <div class="set"><label id="fcL">Calm view</label><p class="small muted">Hides "extra help" labels and read-aloud links.</p><div class="chips" role="group" aria-labelledby="fcL" data-setting="focus"><button data-v="off">Off</button><button data-v="on">On</button></div></div>
+  <div class="set"><label id="mtL">Motion</label><div class="chips" role="group" aria-labelledby="mtL" data-setting="motion"><button data-v="on">Gentle</button><button data-v="off">None</button></div></div>
+  <div class="set"><label id="sdL">Sound effects</label><p class="small muted">Soft tones when you reveal or get an answer right.</p><div class="chips" role="group" aria-labelledby="sdL" data-setting="sound"><button data-v="off">Off</button><button data-v="on">On</button></div></div>
+  <div class="row" style="justify-content:flex-end; margin-top:.75rem"><button class="btn solid" id="closeSettings">Done</button></div>
+</dialog>
+
+<script src="../../assets/lesson.js"></script>
+<script src="../../assets/three.min.js"></script>
+<script src="../../assets/lattice.js"></script>
+</body>
+</html>

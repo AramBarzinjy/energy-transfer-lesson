@@ -318,3 +318,27 @@ table.notes th{background:var(--leaf-soft)}
 .gamebar{display:flex; gap:.6rem; align-items:center; flex-wrap:wrap; font-weight:700}
 .moth-bg.hunting .moth{cursor:crosshair} .moth-bg.hunting{cursor:crosshair; box-shadow:0 0 0 3px var(--sun)}
 .moth-bg.hunting .moth::after{content:""; position:absolute; inset:-4px}
+
+/* ---- lattice enthalpies models */
+.lat3d,.cram,.polar{display:flex; flex-direction:column; gap:.6rem}
+.lat-energy{display:flex; flex-wrap:wrap; align-items:center; gap:.4rem .8rem; font-size:.95em}
+.le-bar{flex:1 1 140px; max-width:260px; height:12px; border-radius:6px; background:var(--leaf-soft); overflow:hidden; border:1px solid var(--line)}
+.le-bar i{display:block; height:100%; width:0; background:var(--leaf); transition:width 1.2s ease}
+.le-bar i.up{background:var(--heat)}
+:root[data-motion="off"] .le-bar i{transition:none}
+.cram-pick{display:flex; flex-wrap:wrap; gap:.6rem 1.2rem}
+.cram-pick label{display:flex; flex-direction:column; gap:.25rem; font-weight:700; font-size:.95em}
+.cram-pick select{min-height:44px; font:inherit; padding:.3rem .5rem; border-radius:8px; border:1px solid var(--line); background:var(--surface); color:var(--ink); min-width:9rem}
+.cram-fig svg{width:100%; height:auto; max-width:440px; min-width:0}
+.cram-steps{margin:0; display:flex; flex-direction:column; gap:.45rem}
+.cram-li{display:flex; gap:.6rem; align-items:flex-start; padding:.5rem .6rem; border-radius:10px; background:var(--leaf-soft); animation:fadeUp .35s ease}
+:root[data-motion="off"] .cram-li{animation:none}
+.cram-k{flex:none; width:1.9em; height:1.9em; border-radius:50%; display:grid; place-items:center; background:var(--leaf); color:var(--surface); font-weight:700}
+@keyframes fadeUp{from{opacity:0; transform:translateY(6px)} to{opacity:1; transform:none}}
+.polar-fig svg{width:100%; height:auto; max-width:380px; min-width:0}
+.polar-meter{display:flex; align-items:center; gap:.6rem; font-size:.85em; color:var(--muted)}
+.pm-bar{flex:1; height:12px; border-radius:6px; background:linear-gradient(90deg,var(--leaf-soft),var(--sun-soft)); border:1px solid var(--line); overflow:hidden}
+.pm-bar i{display:block; height:100%; background:linear-gradient(90deg,var(--leaf),var(--sun-fill)); transition:width .5s ease}
+:root[data-motion="off"] .pm-bar i{transition:none}
+.crambox{display:grid; grid-template-columns:auto 1fr; gap:.4rem .9rem; align-items:baseline}
+.crambox b.k{font-family:var(--font-display); font-size:1.5em; color:var(--leaf); line-height:1}
